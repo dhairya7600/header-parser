@@ -15,4 +15,11 @@ A simple Node.js API that returns information about the client making the reques
 
 ### GET `/api/whoami`
 
-#### Example:
+#### Example: http://localhost:3000/api/whoami
+#### Response:
+```json
+{
+  "ipaddress": "::1",
+  "language": "en-US,en;q=0.9",
+  "software": "Mozilla/5.0 ..."
+}
